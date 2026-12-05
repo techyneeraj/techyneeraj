@@ -1,18 +1,18 @@
-<!-- Animated Neon Cyber Wave Banner -->
+<!-- Clean Full-Width Header Banner (Zero Broken Images) -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:0f172a,100:0ea5e9&height=210&section=header&text=Neeraj%20Kumar&fontSize=52&fontColor=38bdf8&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20%26%20Backend%20Developer%20%7C%20Java%20%E2%80%A2%20MERN%20Stack%20%E2%80%A2%20DSA&descAlignY=57&descSize=17" />
+  <img width="100%" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
 </div>
 
-<!-- Split-Screen Hero Section (Left: Dynamic Intro & Terminal | Right: Your Photo) -->
+<!-- Split-Screen Hero Section (Left: Dynamic Intro | Right: Your Photo) -->
 <table>
   <tr>
     <td width="63%" valign="top">
       <h2>Hi there 👋, I'm <a href="https://www.linkedin.com/in/neeraj-kumar-074b2b35b/">Neeraj Kumar</a>!</h2>
       <a href="https://github.com/techyneeraj">
-        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=900&color=38BDF8&vCenter=true&multiline=false&width=520&height=35&lines=Software+Development+Engineer+(SDE-1);Full-Stack+MERN+%26+React.js+Developer;Java+17+%26+Spring+Boot+Backend+Engineer;360%2B+DSA+Problems+Solved+(GFG+%26+LeetCode)" alt="Typing SVG" />
+        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=900&color=38BDF8&vCenter=true&multiline=false&width=520&height=35&lines=Aspiring+Software+Engineer+(SDE-1);Final-Year+B.Tech+CSE+Undergrad+%40+LPU;Full-Stack+MERN+%26+React.js+Developer;Java+17+%26+Spring+Boot+Backend+Developer" alt="Typing SVG" />
       </a>
       <p>
-        Computer Science undergraduate at <b>Lovely Professional University (CGPA: 7.08)</b> skilled in building scalable full-stack web applications with the <b>MERN Stack (MongoDB, Express.js, React.js, Node.js)</b> and backend services in <b>Java 17 & Spring Boot</b>.
+        Final-year Computer Science undergraduate at <b>Lovely Professional University (CGPA: 7.08)</b> skilled in building scalable full-stack web applications with the <b>MERN Stack (MongoDB, Express.js, React.js, Node.js)</b> and backend services in <b>Java 17 & Spring Boot</b>.
       </p>
       <ul>
         <li>🔭 <b>Currently Building:</b> Full-stack web applications & backend REST APIs</li>
@@ -36,7 +36,7 @@
       </p>
     </td>
     <td width="37%" align="center" valign="middle">
-      <img src="NeerajPhot.jpeg" alt="Neeraj Kumar" width="270" />
+      <img src="./NeerajPhot.jpeg" alt="Neeraj Kumar" width="270" />
       <br/><br/>
       <img src="https://komarev.com/ghpvc/?username=techyneeraj&label=Profile%20Views&color=0284c7&style=for-the-badge" alt="Profile Views" />
     </td>
@@ -103,7 +103,7 @@
       <ul>
         <li>Engineered an end-to-end automated CI/CD workflow using <b>GitHub Actions</b> and <b>Docker Hub</b>.</li>
         <li>Configured multi-stage container builds and automated build/push pipelines for frontend & backend services.</li>
-        <li>Eliminated manual deployment steps and environment mismatches.</li>
+        <li>Reduced manual deployment steps and environment mismatches.</li>
       </ul>
       <p align="center"><code>Docker</code> • <code>GitHub Actions</code> • <code>CI/CD</code> • <code>YAML</code></p>
     </td>
@@ -140,16 +140,4 @@
 <!-- 3D Isometric Contribution Calendar -->
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=techyneeraj&theme=tokyonight" width="96%" />
-</div>
-
-<br/>
-
-<!-- Animated Contribution Snake -->
-<div align="center">
-  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="96%" />
-</div>
-
-<!-- Animated Footer Wave -->
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,60:0f172a,100:090d16&height=110&section=footer" />
 </div>
