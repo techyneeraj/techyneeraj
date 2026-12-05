@@ -36,7 +36,7 @@
       </p>
     </td>
     <td width="37%" align="center" valign="middle">
-      <img src="YAHAN_APNA_DRAG_AND_DROP_IMAGE_LINK_PASTE_KAR" alt="Neeraj Kumar" width="270" />
+      <img src="NeerajPhot.jpeg" alt="Neeraj Kumar" width="270" />
       <br/><br/>
       <img src="https://komarev.com/ghpvc/?username=techyneeraj&label=Profile%20Views&color=0284c7&style=for-the-badge" alt="Profile Views" />
     </td>
