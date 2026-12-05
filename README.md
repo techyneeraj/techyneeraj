@@ -1,6 +1,6 @@
 <!-- Animated Neon Cyber Wave Banner -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:0f172a,100:0ea5e9&height=210&section=header&text=Neeraj%20Kumar&fontSize=52&fontColor=38bdf8&animation=fadeIn&fontAlignY=35&desc=Java%20Full-Stack%20Developer%20%7C%20Spring%20Boot%20%E2%80%A2%20Microservices%20%E2%80%A2%20React.js&descAlignY=57&descSize=17" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:0f172a,100:0ea5e9&height=210&section=header&text=Neeraj%20Kumar&fontSize=52&fontColor=38bdf8&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20%26%20Backend%20Developer%20%7C%20Java%20%E2%80%A2%20MERN%20Stack%20%E2%80%A2%20DSA&descAlignY=57&descSize=17" />
 </div>
 
 <!-- Split-Screen Hero Section (Left: Dynamic Intro & Terminal | Right: Your Photo) -->
@@ -9,14 +9,14 @@
     <td width="63%" valign="top">
       <h2>Hi there 👋, I'm <a href="https://www.linkedin.com/in/neeraj-kumar-074b2b35b/">Neeraj Kumar</a>!</h2>
       <a href="https://github.com/techyneeraj">
-        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=900&color=38BDF8&vCenter=true&multiline=false&width=520&height=35&lines=Software+Development+Engineer+(SDE-1);Java+17+%26+Spring+Boot+3+Microservices;Full-Stack+MERN+%26+React.js+Developer;360%2B+DSA+Problems+Solved+(GFG+%26+LeetCode)" alt="Typing SVG" />
+        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=900&color=38BDF8&vCenter=true&multiline=false&width=520&height=35&lines=Software+Development+Engineer+(SDE-1);Full-Stack+MERN+%26+React.js+Developer;Java+17+%26+Spring+Boot+Backend+Engineer;360%2B+DSA+Problems+Solved+(GFG+%26+LeetCode)" alt="Typing SVG" />
       </a>
       <p>
-        Computer Science undergraduate at <b>Lovely Professional University (CGPA: 7.08)</b> specializing in building scalable backend <b>Microservices</b>, idempotent APIs, and responsive full-stack applications using <b>Java 17, Spring Boot 3, Redis, RabbitMQ, MySQL, and React.js</b>.
+        Computer Science undergraduate at <b>Lovely Professional University (CGPA: 7.08)</b> skilled in building scalable full-stack web applications with the <b>MERN Stack (MongoDB, Express.js, React.js, Node.js)</b> and backend services in <b>Java 17 & Spring Boot</b>.
       </p>
       <ul>
-        <li>🔭 <b>Currently Building:</b> Distributed backend systems & high-concurrency Java services</li>
-        <li>🌱 <b>Deep-Diving Into:</b> System Design, Distributed Caching & Event-Driven Architecture</li>
+        <li>🔭 <b>Currently Building:</b> Full-stack web applications & backend REST APIs</li>
+        <li>⚙️ <b>DevOps & Automation:</b> Containerized CI/CD pipelines using Docker & GitHub Actions</li>
         <li>⚡ <b>Problem Solving:</b> 360+ DSA problems solved across GeeksforGeeks & LeetCode</li>
         <li>📫 <b>Reach Me:</b> <a href="mailto:neerajkumar414136@gmail.com">neerajkumar414136@gmail.com</a></li>
       </ul>
@@ -36,7 +36,7 @@
       </p>
     </td>
     <td width="37%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/techyneeraj/techyneeraj/main/NeerajPhot.jpg" alt="Neeraj Kumar" width="270" style="border-radius: 16px;" />
+      <img src="YAHAN_APNA_DRAG_AND_DROP_IMAGE_LINK_PASTE_KAR" alt="Neeraj Kumar" width="270" />
       <br/><br/>
       <img src="https://komarev.com/ghpvc/?username=techyneeraj&label=Profile%20Views&color=0284c7&style=for-the-badge" alt="Profile Views" />
     </td>
@@ -45,7 +45,7 @@
 
 <br/>
 
-<!-- GitHub Trophies Bar (TechyCSR / MadhavJee Signature Element) -->
+<!-- GitHub Trophies Bar -->
 <div align="center">
   <h3>🏆 GitHub Achievements & Developer Trophies</h3>
   <a href="https://github.com/techyneeraj">
@@ -61,7 +61,7 @@
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,spring,react,nodejs,express,js,cpp,c,python,mysql,mongodb,redis,rabbitmq,docker,githubactions,git,linux,postman,maven,tailwind,html,css&perline=11" alt="Tech Stack Icons" />
+    <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,js,java,spring,cpp,python,mysql,docker,githubactions,git,linux,postman,tailwind,html,css&perline=9" alt="Tech Stack Icons" />
   </a>
 </div>
 
@@ -73,49 +73,48 @@
 
 | Domain | Core Competencies & Tools |
 | :--- | :--- |
-| **Java & Backend** | Java 17 (Multithreading, ExecutorService, CompletableFuture, Streams), Spring Boot 3, Spring MVC, Spring Data JPA (Hibernate), Spring Security (JWT/RBAC), WebSockets (STOMP), JUnit 5, Mockito |
-| **Distributed Systems** | Microservices Architecture, Redis Caching & Distributed Locks, Idempotency-Key Validation, RabbitMQ Message Queues, Token-Bucket Rate Limiting |
-| **Full-Stack & Databases** | React.js, Tailwind CSS, Chart.js, Node.js, Express.js, MySQL (ACID Transactions, Indexing, Pessimistic Locking), MongoDB |
-| **CS Fundamentals** | Data Structures & Algorithms (360+ Solved), Object-Oriented Programming (OOP), DBMS, Operating Systems (OS), Computer Networks (TCP/IP) |
+| **Full-Stack MERN** | React.js (Hooks, Router, Vite), Node.js, Express.js, MongoDB, Tailwind CSS, Chart.js, RESTful APIs |
+| **Java & Backend** | Java 17 (Multithreading, Collections, Streams), Spring Boot 3, Spring MVC, Spring Data JPA, Spring Security (JWT) |
+| **Databases & DevOps** | MySQL (ACID, Indexing), MongoDB, Docker Containers, GitHub Actions CI/CD, Git, Linux, Postman |
+| **CS Fundamentals** | Data Structures & Algorithms (360+ Solved), Object-Oriented Programming (OOP), DBMS, Operating Systems (OS), Computer Networks |
 | **Verified Certifications** | **Oracle Certified Foundations Associate** • **NPTEL Cloud Computing** • **Coursera TCP/IP & Advanced Topics** • **CipherSchools DSA in C++** |
 
 </details>
 
 ---
 
-### 🚀 Featured Production Systems
+### 🚀 Featured Projects (Live on GitHub)
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3 align="center">🛒 ScaleCart</h3>
-      <p align="center"><b>Distributed E-Commerce & Food Ordering</b></p>
+      <h3 align="center">🤖 <a href="https://github.com/techyneeraj">ProjectCostAI</a></h3>
+      <p align="center"><b>AI-Based Project Cost & Timeline Prediction</b></p>
       <ul>
-        <li>Modular <b>Spring Boot 3 Microservices</b> with MVCS architecture and <b>React.js</b> storefront.</li>
-        <li><b>Redis caching</b> & atomic <b>distributed locks</b> to prevent inventory overselling during flash sales.</li>
-        <li>Async invoice & email processing via <b>RabbitMQ</b> message queues.</li>
+        <li>Full-stack <b>MERN</b> application integrating <b>React (Vite)</b>, <b>Node.js/Express</b>, and <b>MongoDB</b> with a <b>Python (Flask + Scikit-learn)</b> ML service.</li>
+        <li>Predicts software project budgets and delivery timelines using trained regression models.</li>
+        <li>Clean REST API architecture with responsive frontend UI.</li>
       </ul>
-      <p align="center"><code>Java 17</code> • <code>Spring Boot</code> • <code>Redis</code> • <code>RabbitMQ</code> • <code>MySQL</code> • <code>React</code></p>
+      <p align="center"><code>React</code> • <code>Node.js</code> • <code>Express</code> • <code>MongoDB</code> • <code>Python</code></p>
     </td>
     <td width="33%" valign="top">
-      <h3 align="center">💳 FinVault</h3>
-      <p align="center"><b>Idempotent Digital Wallet & Analytics</b></p>
+      <h3 align="center">⚙️ <a href="https://github.com/techyneeraj/devops_project">CI/CD Pipeline</a></h3>
+      <p align="center"><b>Automated Full-Stack Deployment Workflow</b></p>
       <ul>
-        <li>P2P wallet with <b>Spring Security (JWT/RBAC)</b> and <b>Chart.js</b> spending analytics.</li>
-        <li><b>Redis Idempotency-Key</b> validation preventing duplicate debits on network retries.</li>
-        <li>Double-entry ledger integrity using <code>@Transactional</code> & <b>MySQL pessimistic row locking</b>.</li>
+        <li>Engineered an end-to-end automated CI/CD workflow using <b>GitHub Actions</b> and <b>Docker Hub</b>.</li>
+        <li>Configured multi-stage container builds and automated build/push pipelines for frontend & backend services.</li>
+        <li>Eliminated manual deployment steps and environment mismatches.</li>
       </ul>
-      <p align="center"><code>Java 17</code> • <code>Spring Security</code> • <code>Redis</code> • <code>MySQL</code> • <code>React</code></p>
+      <p align="center"><code>Docker</code> • <code>GitHub Actions</code> • <code>CI/CD</code> • <code>YAML</code></p>
     </td>
     <td width="33%" valign="top">
-      <h3 align="center">📡 DevPulse</h3>
-      <p align="center"><b>Multi-Threaded API Monitor & Gateway</b></p>
+      <h3 align="center">🖥️ <a href="https://github.com/techyneeraj/HighAvailabilityOS">HighAvailabilityOS</a></h3>
+      <p align="center"><b>OS Simulation for Critical Systems</b></p>
       <ul>
-        <li>Live health dashboard powered by <code>CompletableFuture</code> & custom <b>Java thread pools</b>.</li>
-        <li><b>Token-bucket API rate limiter</b> built with Spring Interceptors and Redis.</li>
-        <li>Real-time outage alerts streamed over <b>Spring WebSockets (STOMP)</b>.</li>
+        <li>Simulated high-availability operating system fault tolerance, process scheduling, and resource management.</li>
+        <li>Implemented core OS concepts including process states, failover handling, and system reliability checks.</li>
       </ul>
-      <p align="center"><code>Java 17</code> • <code>ExecutorService</code> • <code>WebSockets</code> • <code>Redis</code> • <code>React</code></p>
+      <p align="center"><code>Python</code> • <code>Operating Systems</code> • <code>Concurrency</code></p>
     </td>
   </tr>
 </table>
@@ -138,14 +137,14 @@
 
 <br/>
 
-<!-- 3D Isometric Contribution Calendar (Signature Pro Developer Widget) -->
+<!-- 3D Isometric Contribution Calendar -->
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=techyneeraj&theme=tokyonight" width="96%" />
 </div>
 
 <br/>
 
-<!-- Animated Contribution Snake (Eats your green contribution squares!) -->
+<!-- Animated Contribution Snake -->
 <div align="center">
   <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="96%" />
 </div>
